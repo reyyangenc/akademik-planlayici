@@ -1,0 +1,54 @@
+Proje Adı: Akademik Planlayıcı
+
+Öğrenci Bilgileri
+Ad Soyad: Reyyan Genç
+E-posta: reyyangenc@gmail.com
+
+Firebase Bilgileri
+Firebase Proje ID: akademik-planlama
+Firebase Kullanım Amacı: Ders ve görev bilgileri Firebase Firestore NoSQL veritabanında tutulmaktadır.
+
+
+Firestore Koleksiyonları
+1. dersler
+Alanlar:
+- ad
+- ogretmen
+- kredi
+- gun
+- saat
+
+2. gorevler
+Alanlar:
+- dersId
+- baslik
+- aciklama
+- teslimTarihi
+- tur
+- tamamlandi
+
+Supabase Bilgileri
+Supabase Proje URL: https://wtwujelacjfyvkwmihns.supabase.co
+Supabase Bucket Adı: akademikplanlama
+Supabase Kullanım Amacı: Profil fotoğrafı ve uygulamada kullanılan görseller Supabase Storage içinde tutulmaktadır.
+
+Örnek Supabase Görsel URL:
+https://wtwujelacjfyvkwmihns.supabase.co/storage/v1/object/public/akademikplanlama/twitty.jpg
+
+SQLite Bilgileri
+SQLite Kullanım Amacı: DrawerHeader içinde görünen profil bilgileri SQLite veritabanından çekilmektedir.
+SQLite Veritabanı Adı: akademikPlanlayici.db
+SQLite Tablo Adı: kullanici
+Alanlar:
+- id
+- adSoyad
+- email
+- fotoUrl
+
+SharedPreferences Bilgileri
+SharedPreferences Kullanım Amacı: Açık/koyu tema bilgisi cihazda saklanmaktadır.
+Key: koyuTema
+
+Giriş Bilgileri
+Firebase/Supabase Giriş E-postası: reyyangnc25@gmail.com
+Şifre: Mobilodev2026.
